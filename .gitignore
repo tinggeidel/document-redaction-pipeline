@@ -1,0 +1,29 @@
+# Secrets. The webhook URL lives here and must never be committed.
+notify/teams_webhook.txt
+
+# Generated sample data and anything a run produces.
+sample/
+input/
+output/
+logs/
+
+# Real documents must never enter this repository under any name.
+*.pdf
+*.xlsx
+!docs/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

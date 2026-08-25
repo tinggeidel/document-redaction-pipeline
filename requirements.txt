@@ -1,0 +1,12 @@
+# Core pipeline: splitting, matching, reporting.
+pypdf>=4.0
+openpyxl>=3.1
+
+# Redaction. PyMuPDF does the destructive content-stream rewrite; nothing
+# else in the Python ecosystem removes content rather than covering it.
+pymupdf>=1.24
+
+# OCR. Needs the Tesseract binary installed separately; see the README.
+pytesseract>=0.3.10
+pypdfium2>=4.20
+pillow>=10.0
